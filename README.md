@@ -79,4 +79,4 @@ GEMINI_API_KEY=your_api_key_here
 
 ## 📄 License
 
-MIT License — free to use and modify.
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may read, learn from and use this code for noncommercial purposes; commercial use is not permitted.
